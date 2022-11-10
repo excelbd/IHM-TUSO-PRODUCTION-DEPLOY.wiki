@@ -117,5 +117,3 @@ volumes:
 
 ![image](https://user-images.githubusercontent.com/92359442/200759612-224dc384-0a59-477c-8924-bf7ef409a811.png)
 
-
-**Go To:** [Next Page](https://github.com/excel-azmin/IHM-TUSO-PRODUCTION-SETUP/wiki/Restore-Database) to Restore Database
