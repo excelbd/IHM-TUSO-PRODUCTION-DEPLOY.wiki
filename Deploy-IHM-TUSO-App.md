@@ -112,7 +112,7 @@ volumes:
 
 # Wow! Congratulations!! you have done everything successfully.
 
-* Brows your application `tuso.example.com`
+* Browse your application `tuso.example.com`
 
 
 ![image](https://user-images.githubusercontent.com/92359442/200759612-224dc384-0a59-477c-8924-bf7ef409a811.png)
